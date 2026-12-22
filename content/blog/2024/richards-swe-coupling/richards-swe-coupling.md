@@ -25,6 +25,6 @@ See also:
 - [slides](/research/upload/2024-02-06-pint_slides.pdf) from my talk at PinT 2024
 - my [poster](/research/upload/2023_essence_poster.pdf) at the Swedish e-Science conference 2023
 
-***Collaborators:** [Philipp Birken](https://www.maths.lu.se/staff/philipp-birken) and [Andreas Dedner](https://warwick.ac.uk/fac/sci/maths/people/staff/andreas_dedner/).*
+***Collaborators:** [Philipp Birken](https://orcid.org/0000-0002-6706-3634) and [Andreas Dedner](https://orcid.org/0000-0003-4387-9791).*
 
 [^1]: Bastian, P. et al. ([2012](https://doi-org.ludwig.lub.lu.se/10.1007/978-3-642-25100-9_65)); Maxwell, R. M. et al. ([2014](https://doi.org/10.1002/2013WR013725))

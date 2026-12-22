@@ -5,7 +5,7 @@ eleventyNavigation:
   order: 2
 ---
 
-I am a PhD student in Computational Science at Lund University, supervised by [Philipp Birken](https://www.maths.lu.se/staff/philipp-birken) and [Mengwu Guo](https://www.mengwuguo.com/).
+I am a PhD student in Computational Science at Lund University, supervised by [Philipp Birken](https://portal.research.lu.se/en/persons/philipp-birken/) and [Mengwu Guo](https://www.mengwuguo.com/).
 
 I am mainly interested in how complex, interdependent systems communicate, and if I can help improve that communication.
 My focus is on atmosphere-ice-ocean interactions in climate models, but you will see that this is not the only problem I have worked on!
@@ -21,7 +21,7 @@ See also:
 ## Papers
 
 1. **SWEET – Shallow Water Equation Environment for Tests v1.0** (in press) <br>
-K. Gaddameedi, F. Hamon, D. Huber, T. Lunet, P. S. Peixoto, J. G. Caldas Steinstraesser, M. Schreiber, V. Schüller. *To appear in Geosci. Model Dev.*, [preprint on EGUsphere](https://doi.org/10.5194/egusphere-2025-5156).
+K. Gaddameedi, F. Hamon, D. Huber, T. Lunet, P. S. Peixoto, J. G. Caldas Steinstraesser, M. Schreiber, V. Schüller. *Geosci. Model Dev.*, [DOI](https://doi.org/10.5194/gmd-19-11563-2026).
 2. **Analysis of Bulk Interface Conditions for Atmosphere-Ice-Ocean Coupling** (in press)<br>
 V. Schüller, P. Birken, H. Kjellson. *To appear in the DD29 Proceedings*, [PDF available](https://www.ddm.org/DD29/proceedings/ID21_pages.pdf).
 3. **Quantifying Coupling Errors in Atmosphere-Ocean-Sea Ice Models: A Study of Iterative and Non-Iterative Approaches in the EC-Earth AOSCM** (2025)<br>

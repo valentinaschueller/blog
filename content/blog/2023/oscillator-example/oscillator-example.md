@@ -20,4 +20,4 @@ See also:
 - [slides](/research/upload/2022-09-22-gacm_slides.pdf) from my talk at GACM 2022
 - the associated [preCICE tutorial](https://precice.org/tutorials-oscillator.html) written by Benjamin Rodenberg
 
-***Collaborators:** [Benjamin Rodenberg](https://www.cs.cit.tum.de/sccs/personen/benjamin-rodenberg/); [Benjamin Uekermann](https://www.simtech.uni-stuttgart.de/exc/people/Uekermann/); [Hans-Joachim Bungartz](https://www.professoren.tum.de/bungartz-hans-joachim/).*
+***Collaborators:** [Benjamin Rodenberg](https://orcid.org/0000-0002-3116-0133); [Benjamin Uekermann](https://orcid.org/0000-0002-1314-9969); [Hans-Joachim Bungartz](https://dblp.org/pid/b/HansJoachimBungartz.html).*
