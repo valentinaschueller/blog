@@ -129,6 +129,12 @@ Stort tack till de trevliga medarbetarna på Malmö stadsarkiv som hjälpte mig 
 Tack Viktor för att inspirera mig att börja läsa om Malmös historia!
 Och slutligen tack Felix, som hjälpte mig tolka några artiklar där min svenska inte räckte till + läste första versionen av den här texten!
 
+---
+
+PS (30/12/26). I oktober träffades jag och några kompisar på (den nya) Far i hatten i Folkets park för att minnas att Anders fick stänga ner för 150 år sedan. Här var affischen jag skapade till det:
+
+{% image "./farihatten.png", "Ceci n'etait pas far i hatten" %}
+
 [^1]: Som det visar sig är jag inte den enda som 1. läste den här boken på 2020-talet och 2. blev lite besatt av någonting jag hittade däri. Kolla: https://flyktlinjer.wordpress.com/2023/07/09/malmo-delikatessen-som-forsvann/ R.I.P. Limhamnsräkor!
 [^2]: https://malmo.se/Folkets-Park/Verksamheter/Far-i-Hatten.html
 [^3]: http://ortshistoria.se/stad/malmo/befolkning#3, https://planteringsforeningen.se/en-tidsresa/foreningen-bildas/
